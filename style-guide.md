@@ -15,8 +15,8 @@ The designs were created to the following widths:
 
 - Light red: #ff5757
 - Orangey yellow: #ffb01f
-- Green teal: #00bd91
-- Cobalt blue: #1125d4
+- Green teal: hsl(166, 100%, 37%)
+- Cobalt blue: hsl(234, 85%, 45%)
 
 ## Gradients
 
