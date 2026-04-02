@@ -1,0 +1,138 @@
+*{
+    padding: 0%;
+    margin: 0%;
+}
+
+html, body{
+    height: 100%;
+    width: 100%;
+}
+
+@font-face {
+    font-family: "Custom";
+    src: url(/assets/fonts/HankenGrotesk-VariableFont_wght.ttf);
+}
+
+body{
+    display: grid;
+    font-family: Custom;
+    background-color: #ebf1ff;
+    align-items: center;
+    justify-content: center;
+}
+
+.container{
+    display: flex;
+    background-color: white;
+    height: 345px;
+    width: 500px;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.cardleft{
+    display: grid;
+    text-align: center;
+    justify-content: center;
+}
+#left{
+    background: linear-gradient(to top,#2e2be9,#7857ff);
+    height: 100%;
+    width: 50%;
+    border-radius: 20px;
+    justify-content: center;
+}
+
+.heading{
+    margin-top: 25px;
+    color: #c8c7ff;
+    font-weight: 700;
+    height: max-content;    
+}
+
+.status{
+    background:linear-gradient(to top,#2421ca00,#4e21ca);
+    padding: 30px;
+    padding-bottom: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    text-align: center;
+    color: white;
+    margin-top: -20px;
+    margin-left: 55px;
+}
+
+.status_top{
+    font-size: 300%;
+    font-weight: 900;
+}
+
+.status_bottom{
+    color: #c8c7ff;
+}
+
+.content{
+    margin-top: -25px;
+    color: white;
+    font-weight: 700;
+    font-size: 150%;
+    height: max-content;
+}
+
+.txt{
+    font-size: 75%;
+    margin-left: 40px;
+    margin-right: 40px;
+    color: #c8c7ff;
+    margin-top: -30px;
+}
+
+#right{
+    align-items: center;
+    justify-content: center;
+    background-color: antiquewhite;
+    width: 50%;
+
+}
+
+.summary{
+background-color: aquamarine;
+text-align: left;
+align-items: left;
+justify-content: left;
+}
+
+.level{
+    display: grid;
+    grid-template-columns: auto 2fr 1fr;
+    gap: 10px;
+}
+
+.pic{
+    background-color: aqua;
+    height: 20px;
+    width: 20px;
+}
+#reaction{
+background-color: brown;
+}
+#memory{
+background-color: blue;    
+}
+#verbal{
+background-color: cadetblue;
+}
+#visual{
+background-color: chartreuse;
+}
+.continue{
+    background-color: #303b5a;
+    padding: 10px;
+    color: white;
+}
+
+img{
+background-color: #2e2be9;}
