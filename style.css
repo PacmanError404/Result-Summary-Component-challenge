@@ -10,7 +10,7 @@ html, body{
 
 @font-face {
     font-family: "Custom";
-    src: url(/assets/fonts/HankenGrotesk-VariableFont_wght.ttf);
+    src: url(HankenGrotesk-VariableFont_wght.ttf);
 }
 
 body{
@@ -113,6 +113,9 @@ padding-right: 2px;
 margin-top: -15px;
 }
 
+.level img{
+    padding-top: 2px;
+}
 #reaction{
     margin-top: 0px;
     border-radius: 5px;
@@ -153,4 +156,8 @@ background-color: #303b5a;
 padding: 10px;
 border-radius: 1000px;
 font-size: 80%;
+}
+
+.continue:hover{
+    background: linear-gradient(to top,#2e2be9,#7857ff);
 }
